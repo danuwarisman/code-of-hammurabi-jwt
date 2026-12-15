@@ -1,0 +1,110 @@
+# Auth flow — 2026-12-15T13:16:54Z
+# target: http://localhost:3004
+
+## POST /auth/register
+HTTP/1.1 201 Created
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Vary: Origin
+X-RateLimit-Limit: 100
+X-RateLimit-Remaining: 99
+X-RateLimit-Reset: 60
+Content-Type: application/json; charset=utf-8
+Content-Length: 110
+ETag: W/"6e-BOqZBkHr9zsgmX5PuRrOvW88Ssk"
+Date: Tue, 15 Dec 2026 13:16:54 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":5,"email":"net_1797340614@hammurabi.test","name":"Real Evidence","createdAt":"2026-12-15T13:16:54.738Z"}
+## POST /auth/login
+{"accessToken":"[REDACTED]","tokenType":"Bearer","expiresIn":900,"user":{"id":5,"email":"net_1797340614@hammurabi.test","name":"Real Evidence","createdAt":"2026-12-15T13:16:54.738Z"}}
+
+## GET /laws with Authorization: Bearer ***
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Vary: Origin
+X-RateLimit-Limit: 100
+X-RateLimit-Remaining: 98
+X-RateLimit-Reset: 26
+Content-Type: application/json; charset=utf-8
+Content-Length: 1486
+ETag: W/"5ce-V6lDs/hWhNDajlwUzz6W1lA9r8c"
+Date: Tue, 15 Dec 2026 13:16:55 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"id":6,"pasalNum":196,"title":"Hukum Mata Ganti Mata (Lex Talionis)","caste":"Awilum","text":"If a man destroy the eye of a man (gentleman), they shall destroy his eye.","logic":"Membatasi aksi balas dendam keluarga tanpa batas (blood feud) menjadi hukuman proporsional resmi antar-bangsawan.","isActive":true,"createdAt":"2026-12-15T12:08:06.202Z"},{"id":2,"pasalNum":23,"title":"Ganti Rugi oleh Kas Pemerintah Kota","caste":"Mushkenum","text":"If the brigand be not captured, the city and governor shall compensate him for whatever was lost.","logic":"Konsep awal asuransi sosial negara: keamanan wilayah adalah tanggung jawab langsung pemerintah kota.","isActive":true,"createdAt":"2026-12-15T12:01:56.172Z"},{"id":3,"pasalNum":117,"title":"Batas Perbudakan Utang (3 Tahun)","caste":"Wardum","text":"For three years they shall work in the house of their master; in the fourth year they shall be given their freedom.","logic":"Mencegah perbudakan permanen seumur hidup bagi warga Babilonia yang gagal melunasi utang komersial.","isActive":true,"createdAt":"2026-12-15T12:01:56.172Z"},{"id":4,"pasalNum":229,"title":"Tanggung Jawab Mutlak Arsitek & Tukang","caste":"Awilum","text":"If a builder build a house and the house collapse and cause the death of the owner, that builder shall be put to death.","logic":"Perlindungan keselamatan konsumen konstruksi paling ketat di dunia kuno terhadap kelalaian fatal tukang bangunan.","isActive":true,"createdAt":"2026-12-15T12:01:56.172Z"}]
+## GET /laws without Authorization
+HTTP/1.1 401 Unauthorized
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Vary: Origin
+X-RateLimit-Limit: 100
+X-RateLimit-Remaining: 97
+X-RateLimit-Reset: 25
+Content-Type: application/json; charset=utf-8
+Content-Length: 133
+ETag: W/"85-QWP3poOSYhTpLjMBpKCMjXZu7h4"
+Date: Tue, 15 Dec 2026 13:16:55 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Akses ditolak: token JWT tidak ada. Kirim header Authorization: Bearer <token>.","error":"Unauthorized","statusCode":401}
+## POST /laws with Authorization: Bearer ***
+HTTP/1.1 201 Created
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Vary: Origin
+X-RateLimit-Limit: 100
+X-RateLimit-Remaining: 99
+X-RateLimit-Reset: 60
+Content-Type: application/json; charset=utf-8
+Content-Length: 193
+ETag: W/"c1-dHAH4bMoMyoHP9ljNd4Uk+nESYo"
+Date: Tue, 15 Dec 2026 13:16:55 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":7,"pasalNum":999,"title":"Pasal real evidence","caste":"Awilum","text":"Pasal ini dibuat sebagai bukti uji JWT.","logic":"Evidence","isActive":true,"createdAt":"2026-12-15T13:16:55.425Z"}

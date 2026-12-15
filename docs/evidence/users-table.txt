@@ -1,0 +1,16 @@
+[
+  {
+    "id": 4,
+    "email": "demo.jwt@hammurabi.test",
+    "name": "Demo JWT",
+    "passwordHash": "$2b$10$2ZFte7p8fkqleCsaPKDR2uLdVrRn6iDHE.XReRsue8ELFttGzgM8C",
+    "createdAt": "2026-12-15T12:22:59.066Z"
+  },
+  {
+    "id": 5,
+    "email": "net_1797340614@hammurabi.test",
+    "name": "Real Evidence",
+    "passwordHash": "$2b$10$OUMgwfyLLe6ufXVDbZDAPOo1l2q9FYy/g841RX24nfGbdqLyjHdcO",
+    "createdAt": "2026-12-15T13:16:54.738Z"
+  }
+]
